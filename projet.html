@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Iliass Laabid</title>
+    <link rel="stylesheet" href="projet.css">
+</head>
+<body>
+
+    <header id="home">
+        <div class="nav-container">
+            <div class="logo">
+                <h1 class="stylized-name">Iliass TechStore</h1>
+                <p>ilyaslaabid05@gmail.com</p>
+                <p>0676216314</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">Accueil</a></li>
+                    <li><a href="#products">Produits</a></li>
+                    <li><a href="#recommendations">Avis Clients</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="about" class="hero">
+            <div class="hero-content">
+                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=400" alt="TechStore Logo" class="profile-img">
+                <div class="hero-text">
+                    <h1>Bienvenue chez TechStore ! 📱</h1>
+                    <p>Découvrez les dernières technologies au meilleur prix. Nous sommes spécialisés dans la vente de smartphones haute performance, de PC portables gaming et d'écouteurs sans fil de qualité supérieure.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="products">
+            <h2 class="section-title">Nos Catégories</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                  <a href="sous-partie1.html" target="_blank">
+                  <img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="Phone">
+                  </a>
+                  <h3><a href="sous-partie1.html" target="_blank"><p style="color: rgb(72, 0, 255);">Smartphones</p></a></h3>
+                   <p>Dernières sorties iOS & Android</p>
+                </div>
+                <div class="skill-card">
+                    <a href="projet2.html" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3067/3067260.png" alt="PC">
+                    </a>
+                    <h3><a href="projet2.html" target="_blank"><p style="color: rgb(72, 0, 255);">PC Portables</p></a></h3>
+                    <p>Gaming et Bureautique</p>
+                </div>
+                <div class="skill-card">
+                    <a href="partie3.html" target="_blank">
+                    <img src="https://cdn-icons-png.flaticon.com/512/27/27130.png" alt="Audio">
+                    </a>
+                    <h3><a href="partie3.html" target="_blank"><p style="color: rgb(72, 0, 255);">AirPods</p></a></h3>
+                    <p>Réduction de bruit active</p>
+                </div>
+                 <div class="skill-card">
+                    <a href="partie4.html" target="_blank">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.wdmT3vfEUms5DDCsJdg6xgHaHK?pid=ImgDet&w=195&h=188&c=7&dpr=1.4&o=7&rm=3" alt="Audio">
+                    </a>
+                    <h3><a href="partie4.html" target="_blank"><p style="color: rgb(72, 0, 255);">Vende</p></a></h3>
+                    <p>Vendez votre appareil</p>
+                </div>
+            </div>
+        </section>
+
+    
+
+        <section id="recommendations">
+            <h2 class="section-title">Avis de nos clients</h2>
+            <div class="rec-grid" id="all-recommendations">
+                <div class="recommendation">
+                    <p>"J'ai acheté mon PC chez Iliass TechStore, la livraison a été ultra rapide et le produit est conforme à mes attentes. Je recommande vivement !"</p>
+                </div>
+                <div class="recommendation">
+                    <p>"Le meilleur service client que j'ai vu. Ils m'ont aidé à choisir le téléphone parfait pour mon budget. Merci à toute l'équipe."</p>
+                </div>
+                <div class="recommendation">
+                    <p>"Les écouteurs ont une qualité de son incroyable. Très satisfaite de mon achat sur ce site. Design moderne et facile à utiliser."</p>
+                </div>
+            </div>
+
+            <div class="rec-form">
+                <h3>Laissez un avis client</h3>
+                <input type="text" id="rec_name" placeholder="Votre nom">
+                <textarea id="rec_message" placeholder="Votre avis sur nos produits"></textarea>
+                <div class="submit-container">
+                    <button id="submit_btn" onclick="addRecommendation()">Envoyer l'avis</button>
+                </div>
+            </div>
+        </section>
+
+    
+    </main>
+
+    <a href="#home" class="back-to-top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="30px">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+    </a>
+
+    <script>
+        function addRecommendation() {
+            let message = document.getElementById("rec_message");
+            if (message.value.trim() !== "") {
+                alert("Merci pour votre avis ! Il a été publié sur notre site."); 
+                
+            }
+        }
+   
+    </script>
+</body>
+</html>

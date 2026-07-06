@@ -1,0 +1,215 @@
+/* Tâche 2 : Barre de navigation interactive */
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+    color: #93ff89;
+}
+
+
+/* Styles Généraux */
+body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; color: #333; }
+header { background-color: #000000; color: white; padding: 20px 0; }
+.nav-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+.section-title { color: #000000; border-bottom: 2px solid #000000; display: inline-block; margin-bottom: 20px; }
+
+/* Grille de Produits (Tâche 4) */
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.skill-card { border: 1px solid #ddd; padding: 20px; border-radius: 15px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+.skill-card img { width: 60px; margin-bottom: 10px; }
+
+/* Liste des Projets (Tâche 5) */
+.project-list { background: #f4f4f4; padding: 20px; border-radius: 10px; }
+.project-item { margin: 15px 0; }
+
+/* Bouton Retour en haut (Tâche 8) */
+.back-to-top { position: fixed; bottom: 20px; right: 20px; background: #000000; border-radius: 50%; padding: 10px; display: flex; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }
+
+/* Formulaire */
+.rec-form { margin-top: 40px; background: #eee; padding: 20px; border-radius: 10px; }
+.rec-form input, .rec-form textarea { width: 100%; margin: 10px 0; padding: 10px; border-radius: 5px; border: 1px solid #ccc; box-sizing: border-box; }
+.rec-form button { border: 1px solid #000000; background: white; color: #000000; padding: 10px 30px; cursor: pointer; font-weight: bold; }
+.rec-form button:hover { background: #93ff89; color: white; }
+
+/* Photo de profil (Tâche 3) */
+.profile-img { width: 200px; height: 200px; border-radius: 20px; object-fit: cover; border: 4px solid #000000; }
+.hero-content { display: flex; align-items: center; gap: 30px; margin-top: 30px; }
+/* --- LE CODE CORRECT POUR TES IMAGES --- */
+./* --- LE CODE CORRECT POUR REMPLIR LE BLOC --- */
+/* --- Mise en page de la grille --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+/* --- Style de la carte --- */
+/* --- CONFIGURATION GÉNÉRALE --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fcfcfc;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Titre principal violet souligné */
+.main-title {
+    color: #000000;
+    text-decoration: underline;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    display: inline-block; /* Pour que le souligné suive le texte */
+}
+
+/* Grille de produits */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+/* --- LE STYLE DE LA CARTE PRODUIT --- */
+.product-card {
+    background: white;
+    border-radius: 20px; /* Bords très arrondis comme sur l'image exemple */
+    box-shadow: 0 10px 25px rgba(136, 8, 255, 0.08); /* Ombre douce et large */
+    overflow: hidden; /* SUPER IMPORTANT : force l'image à suivre les bords arrondis de la carte */
+    display: flex;
+    flex-direction: column; /* Aligne l'image en haut et le texte en bas */
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px); /* Petit effet de lévitation au survol */
+}
+
+/* --- LE CODE POUR LES GÉANTES PHOTOS SANS BORDURES --- */
+.full-block-image {
+    width: 100%;       /* L'image prend toute la largeur de la carte */
+    height: 380px;     /* Définit une très grande hauteur fixe */
+    object-fit: cover;    /* Remplis tout le cadre, même s'il faut recadrer les bords de ton image locale */
+    object-position: center; /* Centre la photo */
+    display: block;    /* Enlève tout espace vide résiduel sous l'image */
+}
+
+/* --- LE CODE POUR LE TEXTE (CENTRE ET SPACIÉ) --- */
+.product-details {
+    padding: 30px; /* Uniquement du padding pour le texte, pas pour l'image */
+    text-align: center; /* Centre tout le contenu textuel */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centre le bouton horizontalement */
+    flex-grow: 1; /* Permet au bloc de texte de prendre l'espace restant */
+}
+
+.product-details h3 {
+    margin: 0 0 15px 0;
+    font-size: 1.5rem;
+    color: #000000;
+}
+
+.price {
+    color: #cf6d5c; /* Violet comme le thème */
+    font-weight: bold;
+    font-size: 1.4rem;
+    margin: 0 0 15px 0;
+}
+
+.description {
+    color: #777;
+    font-size: 0.95rem;
+    margin: 0 0 25px 0;
+    line-height: 1.5;
+    min-height: 45px; /* Assure que toutes les descriptions ont la même hauteur pour l'alignement */
+}
+
+/* Bouton Acheter stylisé (simple et propre comme sur l'image) */
+.buy-button {
+    background-color: #f8f8f8; /* Gris clair */
+    color: #000000;
+    border: 1px solid #000000;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.buy-button:hover {
+    background-color: #7dea75;
+    border-color: #ccc;
+}
+.detail-popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    z-index: 2000;
+    width: 300px;
+    border: 2px solid #333;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 1999;
+}
+.color-selection {
+    margin: 15px 0;
+    text-align: center;
+}
+
+.colors {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.color-dot {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.color-dot:hover {
+    transform: scale(1.2);
+}
+
+.color-dot.active {
+    border-color: #0071e3; /* Couleur de bordure quand sélectionné */
+    transform: scale(1.1);
+}
+
+.selected-color-name {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+    font-weight: bold;
+}
